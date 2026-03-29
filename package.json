@@ -1,0 +1,16 @@
+{
+  "name": "memories-server",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.47.0",
+    "@google/generative-ai": "^0.24.1",
+    "express": "^4.22.1",
+    "node-cron": "^4.2.1",
+    "pg": "^8.20.0",
+    "web-push": "^3.6.7"
+  }
+}
